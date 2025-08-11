@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>May Chen｜商務介紹｜人才 × 組織 × 成長</title>
+  <meta name="description" content="May Chen｜以資料與系統化方法，幫助企業在擴張期建立穩定可複製的管理節奏。服務：績效管理、OKR導入、人才盤點、內訓與HR系統導入。" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="May Chen｜商務介紹｜人才 × 組織 × 成長">
+  <meta property="og:description" content="以資料與系統化方法，幫助企業擴張與落地執行。績效管理、OKR、人才盤點、內訓與HR系統導入。">
+  <meta property="og:url" content="https://your-domain.example/">
+  <!-- 可日後替換為實際圖片 URL（社群分享縮圖） -->
+  <meta property="og:image" content="https://your-domain.example/og.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="May Chen｜商務介紹｜人才 × 組織 × 成長">
+  <meta name="twitter:description" content="以資料與系統化方法，幫助企業擴張與落地執行。">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://your-domain.example/">
+
+  <!-- Favicon（單檔：以 Data URI 內嵌 SVG）-->
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%238AA39B"/><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="white">MC</text></svg>' />
+
+  <!-- Tailwind CDN（單檔可用；未來可改本地打包）-->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind 即時設定：莫蘭迪綠
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#8AA39B',
+            primaryDark: '#6F8F85',
+            accent: '#C9D6CF',
+            surface: '#F5F7F6',
+            ink: '#0B1B18',
+          },
+          boxShadow: {
+            ring: '0 0 0 6px rgba(138,163,155,0.10)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .bg-gradient { background: linear-gradient(135deg, #F5F7F6 0%, #FFFFFF 100%); }
+    .hero-gradient { background: radial-gradient(80% 120% at 10% 10%, #C9D6CF 0%, #FFFFFF 60%); }
+    /* 小動畫 */
+    .fade-up { opacity: 0; transform: translateY(10px); animation: fadeUp .6s ease .1s forwards; }
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .timeline-dot { box-shadow: var(--ring, 0 0 0 6px rgba(138,163,155,0.10)); }
+  </style>
+
+  <!-- Lucide Icons（UMD） -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body class="min-h-screen text-slate-900 bg-gradient">
+
+  <!-- 導覽列 -->
+  <header class="sticky top-0 z-30 backdrop-blur bg-white/75 border-b border-slate-200/60">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="font-semibold tracking-wide text-ink">May Chen</a>
+      <div class="hidden sm:flex gap-5 text-sm">
+        <a href="#about" class="hover:opacity-80">關於我</a>
+        <a href="#skills" class="hover:opacity-80">技能</a>
+        <a href="#projects" class="hover:opacity-80">專案/作品</a>
+        <a href="#experience" class="hover:opacity-80">經歷</a>
+        <a href="#milestones" class="hover:opacity-80">成果里程碑</a>
+        <a href="#contact" class="hover:opacity-80">聯絡我</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="mailto:okla84@gmail.com" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-300 hover:shadow bg-white">
+          <i data-lucide="mail" class="w-4 h-4"></i>
+          <span class="text-sm">Email</span>
+        </a>
+        <a href="https://www.linkedin.com/in/may-chen-besthr/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-white" style="background-color:#8AA39B;">
+          <i data-lucide="linkedin" class="w-4 h-4"></i>
+          <span class="text-sm">LinkedIn</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 hero-gradient"></div>
+    <div class="max-w-6xl mx-auto px-4 py-20 sm:py-28">
+      <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full border border-slate-200 bg-white/60 backdrop-blur fade-up">
+        <span class="w-2 h-2 rounded-full" style="background-color:#8AA39B"></span>
+        <span class="text-xs text-slate-700">商務介紹｜人才 × 組織 × 成長</span>
+      </div>
+      <h1 class="mt-6 text-4xl sm:text-5xl font-bold tracking-tight text-ink fade-up" style="animation-delay:.18s">May Chen</h1>
+      <p class="mt-4 text-lg text-slate-700 max-w-2xl fade-up" style="animation-delay:.26s">
+        以資料與系統化方法，幫助企業擴張與落地執行
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3 fade-up" style="animation-delay:.34s">
+        <a href="#projects" class="px-4 py-2 rounded-xl font-medium text-white" style="background-color:#8AA39B">查看代表性專案</a>
+        <a href="#contact" class="px-4 py-2 rounded-xl border border-slate-300 bg-white">洽談合作</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 關於我 -->
+  <section id="about" class="max-w-6xl mx-auto px-4 py-14">
+    <div class="mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink">關於我</h2>
+      <p class="mt-2 text-slate-600">以人為本、以資料為證、以系統落地</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-2 space-y-4 text-slate-700 leading-relaxed">
+        <p>我專注於「人才 × 組織 × 成長」的整合解決方案，擅長以資料與流程設計驅動績效，並協助企業在擴張期建立穩定可複製的管理節奏。</p>
+        <p>服務內容涵蓋：績效管理制度、OKR 導入與教練、人才盤點與繼任、學習與發展、以及 HR 系統（如 HRIS/SSO/電子簽核）導入企劃與專案治理。</p>
+        <p class="text-sm text-slate-500">※ 以上為示意文字，請將內容替換為你的真實經驗與主張。</p>
+      </div>
+      <div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5">
+          <div class="text-sm font-semibold text-ink">快速資訊</div>
+          <div class="mt-3 space-y-2 text-sm text-slate-700">
+            <div class="flex items-center justify-between gap-3">
+              <div class="inline-flex items-center gap-2 text-slate-600">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                <span class="text-xs">基地</span>
+              </div>
+              <div class="text-sm text-ink">台灣</div>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="inline-flex items-center gap-2 text-slate-600">
+                <i data-lucide="briefcase" class="w-4 h-4"></i>
+                <span class="text-xs">服務模式</span>
+              </div>
+              <div class="text-sm text-ink">專案/顧問/內訓</div>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="inline-flex items-center gap-2 text-slate-600">
+                <i data-lucide="calendar" class="w-4 h-4"></i>
+                <span class="text-xs">可約時段</span>
+              </div>
+              <div class="text-sm text-ink">依專案排程</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技能 -->
+  <section id="skills" class="max-w-6xl mx-auto px-4 py-14">
+    <div class="mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink">技能與方法</h2>
+    </div>
+    <ul class="grid sm:grid-cols-2 md:grid-cols-3 gap-3">
+      <li class="flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-200 bg-white"><i data-lucide="check-circle" class="w-4 h-4 text-primary"></i><span class="text-sm">人才策略與組織設計</span></li>
+      <li class="flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-200 bg-white"><i data-lucide="check-circle" class="w-4 h-4 text-primary"></i><span class="text-sm">績效管理（OKR/KPI）</span></li>
+      <li class="flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-200 bg-white"><i data-lucide="check-circle" class="w-4 h-4 text-primary"></i><span class="text-sm">學習發展與教練</span></li>
+      <li class="flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-200 bg-white"><i data-lucide="check-circle" class="w-4 h-4 text-primary"></i><span class="text-sm">併購與整合（PMI）</span></li>
+      <li class="flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-200 bg-white"><i data-lucide="check-circle" class="w-4 h-4 text-primary"></i><span class="text-sm">人資系統導入（HRIS/SSO/電子簽核）</span></li>
+      <li class="flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-200 bg-white"><i data-lucide="check-circle" class="w-4 h-4 text-primary"></i><span class="text-sm">資料驅動的人才決策</span></li>
+    </ul>
+  </section>
+
+  <!-- 專案/作品 -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 py-14">
+    <div class="mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink">專案 / 作品</h2>
+      <p class="mt-2 text-slate-600">以下為示意卡片，請替換為你的代表性成果</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <a href="#" class="block group rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-lg transition">
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg group-hover:opacity-90 text-ink">AI 驅動的績效管理導入</h3>
+          <i data-lucide="external-link" class="w-4 h-4 opacity-60"></i>
+        </div>
+        <p class="mt-2 text-slate-700 text-sm leading-relaxed">以資料指標與回饋頻率設計，提升目標對齊與執行力</p>
+        <div class="mt-4 inline-flex items-center gap-2 text-xs px-2 py-1 rounded-full" style="background-color:#C9D6CF">
+          <span class="font-medium">Case</span>
+          <i data-lucide="rocket" class="w-3.5 h-3.5"></i>
+        </div>
+      </a>
+      <a href="#" class="block group rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-lg transition">
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg group-hover:opacity-90 text-ink">OKR 對齊與教練計畫</h3>
+          <i data-lucide="external-link" class="w-4 h-4 opacity-60"></i>
+        </div>
+        <p class="mt-2 text-slate-700 text-sm leading-relaxed">分層目標展開＋例會節奏，建立跨部門協作與交付節點</p>
+        <div class="mt-4 inline-flex items-center gap-2 text-xs px-2 py-1 rounded-full" style="background-color:#C9D6CF">
+          <span class="font-medium">Case</span>
+          <i data-lucide="rocket" class="w-3.5 h-3.5"></i>
+        </div>
+      </a>
+      <a href="#" class="block group rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-lg transition">
+        <div class="flex items-center justify-between">
+          <h3 class="font-semibold text-lg group-hover:opacity-90 text-ink">電子簽核與人資系統專案啟動</h3>
+          <i data-lucide="external-link" class="w-4 h-4 opacity-60"></i>
+        </div>
+        <p class="mt-2 text-slate-700 text-sm leading-relaxed">規劃 SSO、組織與權限、表單流程，預計里程碑上線</p>
+        <div class="mt-4 inline-flex items-center gap-2 text-xs px-2 py-1 rounded-full" style="background-color:#C9D6CF">
+          <span class="font-medium">Case</span>
+          <i data-lucide="rocket" class="w-3.5 h-3.5"></i>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 經歷 -->
+  <section id="experience" class="max-w-6xl mx-auto px-4 py-14">
+    <div class="mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink">經歷</h2>
+    </div>
+    <div class="space-y-5">
+      <div class="rounded-2xl border border-slate-200 bg-white p-5">
+        <div class="flex items-start justify-between">
+          <div>
+            <div class="text-lg font-semibold text-ink">HR / People Ops 顧問</div>
+            <div class="text-sm text-slate-600">顧問與專案合作</div>
+          </div>
+          <div class="text-sm text-slate-500">2023 - 至今</div>
+        </div>
+        <div class="mt-1 text-xs text-slate-500 flex items-center gap-2">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> 台灣
+        </div>
+        <ul class="mt-3 grid sm:grid-cols-2 gap-2">
+          <li class="flex items-start gap-2"><span class="mt-1 w-1.5 h-1.5 rounded-full" style="background-color:#8AA39B"></span><span class="text-sm text-slate-700 leading-relaxed">建立績效管理節奏與教練機制，提升產出與回饋品質</span></li>
+          <li class="flex items-start gap-2"><span class="mt-1 w-1.5 h-1.5 rounded-full" style="background-color:#8AA39B"></span><span class="text-sm text-slate-700 leading-relaxed">規劃 HRIS／SSO／電子簽核導入藍圖與專案治理</span></li>
+        </ul>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-5">
+        <div class="flex items-start justify-between">
+          <div>
+            <div class="text-lg font-semibold text-ink">HR Business Partner（高科技產業）</div>
+            <div class="text-sm text-slate-600">企業內部人資</div>
+          </div>
+          <div class="text-sm text-slate-500">2017 - 2023</div>
+        </div>
+        <div class="mt-1 text-xs text-slate-500 flex items-center gap-2">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> 台灣
+        </div>
+        <ul class="mt-3 grid sm:grid-cols-2 gap-2">
+          <li class="flex items-start gap-2"><span class="mt-1 w-1.5 h-1.5 rounded-full" style="background-color:#8AA39B"></span><span class="text-sm text-slate-700 leading-relaxed">協助業務與研發團隊做人才盤點與繼任規劃</span></li>
+          <li class="flex items-start gap-2"><span class="mt-1 w-1.5 h-1.5 rounded-full" style="background-color:#8AA39B"></span><span class="text-sm text-slate-700 leading-relaxed">設計招募與任用機制，縮短關鍵職缺填補周期</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成果里程碑 -->
+  <section id="milestones" class="max-w-6xl mx-auto px-4 py-14">
+    <div class="mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink">成果里程碑</h2>
+    </div>
+    <div class="relative">
+      <div class="absolute left-4 sm:left-1/2 sm:-translate-x-1/2 top-0 bottom-0 w-px bg-slate-200"></div>
+      <div class="space-y-6">
+        <div class="relative flex sm:items-center gap-4">
+          <div class="shrink-0 ml-2 sm:ml-0 sm:w-1/2 sm:text-right">
+            <div class="text-sm text-slate-500">2025 Q3</div>
+          </div>
+          <div class="relative">
+            <span class="absolute -left-6 sm:left-1/2 sm:-translate-x-1/2 w-3 h-3 rounded-full timeline-dot" style="background-color:#8AA39B"></span>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 sm:w-1/2">
+            <div class="flex items-center gap-2">
+              <i data-lucide="award" class="w-4 h-4" style="color:#8AA39B"></i>
+              <div class="font-medium text-ink">啟動電子簽核導入專案</div>
+            </div>
+            <div class="mt-1 text-sm text-slate-700 leading-relaxed">完成需求盤點、表單清冊、組織與權限規則初版</div>
+          </div>
+        </div>
+        <div class="relative flex sm:items-center gap-4">
+          <div class="shrink-0 ml-2 sm:ml-0 sm:w-1/2 sm:text-right">
+            <div class="text-sm text-slate-500">2024</div>
+          </div>
+          <div class="relative">
+            <span class="absolute -left-6 sm:left-1/2 sm:-translate-x-1/2 w-3 h-3 rounded-full timeline-dot" style="background-color:#8AA39B"></span>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 sm:w-1/2">
+            <div class="flex items-center gap-2">
+              <i data-lucide="award" class="w-4 h-4" style="color:#8AA39B"></i>
+              <div class="font-medium text-ink">建立 OKR 年度循環</div>
+            </div>
+            <div class="mt-1 text-sm text-slate-700 leading-relaxed">導入季度檢視與回饋節奏，提升跨部門交付效率</div>
+          </div>
+        </div>
+        <div class="relative flex sm:items-center gap-4">
+          <div class="shrink-0 ml-2 sm:ml-0 sm:w-1/2 sm:text-right">
+            <div class="text-sm text-slate-500">2023</div>
+          </div>
+          <div class="relative">
+            <span class="absolute -left-6 sm:left-1/2 sm:-translate-x-1/2 w-3 h-3 rounded-full timeline-dot" style="background-color:#8AA39B"></span>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 sm:w-1/2">
+            <div class="flex items-center gap-2">
+              <i data-lucide="award" class="w-4 h-4" style="color:#8AA39B"></i>
+              <div class="font-medium text-ink">打造 Learning &amp; Coaching 架構</div>
+            </div>
+            <div class="mt-1 text-sm text-slate-700 leading-relaxed">建立主管讀書會與內部培訓，提升管理者影響力</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 聯絡我 -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 py-14">
+    <div class="mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-ink">聯絡我</h2>
+      <p class="mt-2 text-slate-600">歡迎交流合作或邀約分享</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6">
+        <div class="text-slate-700">偏好用 Email 或 LinkedIn 聯繫，通常能於 1–2 個工作天內回覆。</div>
+        <div class="mt-4 flex flex-col gap-3">
+          <a href="mailto:okla84@gmail.com" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-300 hover:shadow bg-white w-fit">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>okla84@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/may-chen-besthr/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-white w-fit" style="background-color:#8AA39B">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
+            <span>LinkedIn 個人頁</span>
+          </a>
+        </div>
+        <p class="mt-3 text-xs text-slate-500">提示：可將頁首與頁尾的標題、描述換成你的關鍵字。</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6">
+        <div class="font-medium text-ink">商務合作流程</div>
+        <ol class="mt-3 space-y-2 text-sm text-slate-700">
+          <li class="flex gap-2"><span class="mt-1 w-1.5 h-1.5 rounded-full" style="background-color:#8AA39B"></span>初步需求了解（30–45 分鐘）</li>
+          <li class="flex gap-2"><span class="mt-1 w-1.5 h-1.5 rounded-full" style="background-color:#8AA39B"></span>提案與範圍定義（含時程與交付）</li>
+          <li class="flex gap-2"><span class="mt-1 w-1.5 h-1.5 rounded-full" style="background-color:#8AA39B"></span>專案啟動與週期匯報（節奏化）</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <footer class="mt-16 border-t border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>© <span id="year"></span> May Chen. All rights reserved.</div>
+      <div class="flex items-center gap-4">
+        <a href="mailto:okla84@gmail.com" class="inline-flex items-center gap-1 hover:opacity-80"><i data-lucide="mail" class="w-4 h-4"></i>Email</a>
+        <a href="https://www.linkedin.com/in/may-chen-besthr/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 hover:opacity-80"><i data-lucide="linkedin" class="w-4 h-4"></i>LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到頂部 -->
+  <a href="#home" class="fixed bottom-6 right-6 inline-flex items-center justify-center w-11 h-11 rounded-full shadow-lg text-white" style="background-color:#8AA39B" aria-label="返回頂部">↑</a>
+
+  <script>
+    // 初始化年份與圖示
+    document.getElementById('year').textContent = new Date().getFullYear();
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) window.lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
